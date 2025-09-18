@@ -1,2 +1,2 @@
 <?php
-echo "Hola Mundo"
+echo "Hola  {$argv[1]}\n";
